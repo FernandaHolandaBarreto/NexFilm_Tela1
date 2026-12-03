@@ -1,0 +1,33 @@
+/* ----- RESET ----- */
+*{
+    margin: 0;
+    padding: 0;
+    border: none;
+    box-sizing: border-box;
+}
+
+
+:root{
+    --color-primary: #4E148C;
+    --color-bluelight:#93CAF6;
+    --color-purpledark:#3D0E61;
+    --color-purpleeclipse:#461177;
+    --color-purplenight:#613DC1;
+    --color-purpledream:#7364/D2;
+    --color-blueocean:#003671;
+
+    --font-size-h1: 64px;
+    --font-size-h2: 50px;
+    --font-size-h3: 40px;
+    --font-size-h4: 35px;
+    --font-size-h5: 30px;
+    --font-size-h6: 25px;
+    --font-size-body: 18px;
+    --font-size-button: 18px;
+    --font-size-caption: 14px;
+
+    
+    --font-title: "Inter", sans-serif;
+    --font-body:  "Inclusive Sans", sans-serif;
+
+}
