@@ -1,0 +1,145 @@
+@import url(./global.css);
+/* ----- HEADER ----- */
+
+header {
+    width: 100%;
+    height: 95px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 40px;
+
+    background: linear-gradient(
+        90deg,
+        var(--color-purpledark),
+        var(--color-primary),
+        var(--color-purpleeclipse)
+    );
+
+    font-family: var(--font-body);
+}
+
+/* LOGO */
+
+.logo-nexfilm {
+    position: relative;
+    top: 15px;
+    width: 150px;
+    height: 100px;
+
+    object-fit: contain;
+    display: block;
+    transform: scale(1.2);
+}
+
+/* ----- LOCALIZAÇÃO ----- */
+
+.localizacao {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    width: 240px;
+    height: 35px;
+
+    padding: 5px 12px;
+
+    background-color: var(--color-purplenight);
+
+    border-radius: 30px;
+
+    color:var(--color-light);
+
+    font-family: var(--font-body);
+    font-size: 17px;
+    transform: translateX(-150px);
+    
+}
+
+/* TEXTO */
+
+.localizacao span {
+    font-size: 12px;
+    font-family: var(--font-body);
+    white-space: nowrap;
+}
+
+/* ÍCONE DE PESQUISA */
+
+.localizacao img {
+    width: 16px;
+    height: 16px;
+    object-fit: contain;
+}
+
+
+/* ----- MENU DE NAVEGAÇÃO ----- */
+
+nav ul {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+
+    list-style: none;
+    transform: translateX(-300px);
+}
+
+nav ul li a {
+    color: var(--color-light);
+
+    text-decoration: none;
+
+    font-family: var(--font-body);
+    font-size: var(--font-size-body);
+
+}
+
+nav ul li a:hover {
+    color: var(--color-bluelight);
+}
+
+
+/* ----- BOTÕES ----- */
+
+header nav:last-child {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+
+
+/* BOTÃO LOGIN */
+
+.btn-primary {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 135px;
+    height: 42px;
+
+    background: linear-gradient(
+        90deg,
+        #93CAF6 0%,
+        #1685E5 100%
+    );
+
+    color: var(--color-light);
+
+    text-decoration: none;
+    font-family: var(--font-body);
+    font-size: 20px;
+    border-radius: 25px;
+    transform: translateX(-100px);
+}
+
+.informacoes img {
+    width: 35px;
+    height: 35px;
+    transform: translate(670px, 5px);
+
+}
+

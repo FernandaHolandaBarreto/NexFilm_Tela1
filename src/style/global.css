@@ -8,6 +8,8 @@
 
 
 :root{
+    --color-dark:#0000;
+    --color-light: #ffff;
     --color-primary: #4E148C;
     --color-bluelight:#93CAF6;
     --color-purpledark:#3D0E61;
