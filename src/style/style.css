@@ -17,7 +17,7 @@ header {
     padding: 0 40px;
 
     /* Usa o gradiente direto para não falhar caso a variável falhe */
-    background: linear-gradient(90deg, #3D0E61 0%, #4E148C 50%, #461177 100%);
+    background: linear-gradient(90deg, #3D0E61 0%, #4E148C 50%, #7D1DC7 100%);
 
     font-family: var(--font-body);
 }
@@ -196,6 +196,45 @@ main {
     );
     z-index: 1;
 }
+/* ----- ROLAGEM DO MAIN (BANNERS) E DOS CARDS ----- */
+
+.lista-banners,
+.lista-filmes {
+    display: flex;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory; /* Faz os cards alinharem suavemente ao rolar */
+    padding-bottom: 12px; /* Dá um respiro entre os cards e a barra */
+
+    /* Barra fina e discreta para Firefox */
+    scrollbar-width: thin;
+    scrollbar-color: #4E148C #111111;
+}
+
+/* Barra fina e discreta para Chrome, Edge e Opera */
+.lista-banners::-webkit-scrollbar,
+.lista-filmes::-webkit-scrollbar {
+    display: block; /* Mostra a barra para permitir arrastar no PC */
+    height: 7px;
+}
+
+.lista-banners::-webkit-scrollbar-track,
+.lista-filmes::-webkit-scrollbar-track {
+    background: #111111;
+    border-radius: 10px;
+}
+
+.lista-banners::-webkit-scrollbar-thumb,
+.lista-filmes::-webkit-scrollbar-thumb {
+    background: #4E148C; /* Roxo do seu header */
+    border-radius: 10px;
+}
+
+.lista-banners::-webkit-scrollbar-thumb:hover,
+.lista-filmes::-webkit-scrollbar-thumb:hover {
+    background: #1685E5; /* Azul do seu botão Entrar ao passar o mouse */
+}
 
 /* IMAGEM DE FUNDO DO CARD */
 .card-banner .fundo-banner {
@@ -335,6 +374,54 @@ main {
     max-width: 240px;
     object-fit: contain !important;
     display: block;
+}
+
+/* ----- FORÇA A BARRA DE ROLAGEM NOS BANNERS E NOS CARDS (EM ALTA) ----- */
+
+.lista-banners,
+.lista-filmes {
+    display: flex !important;
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+    padding-bottom: 14px !important;
+
+    /* Firefox */
+    scrollbar-width: thin !important;
+    scrollbar-color: #4E148C #1A1A1A !important;
+}
+
+/* Chrome, Edge, Brave e Safari */
+.lista-banners::-webkit-scrollbar,
+.lista-filmes::-webkit-scrollbar {
+    display: block !important;
+    height: 8px !important; /* Altura da barra para ficar fácil de clicar e arrastar */
+}
+
+.lista-banners::-webkit-scrollbar-track,
+.lista-filmes::-webkit-scrollbar-track {
+    background: #1A1A1A !important;
+    border-radius: 10px !important;
+}
+
+.lista-banners::-webkit-scrollbar-thumb,
+.lista-filmes::-webkit-scrollbar-thumb {
+    background: #4E148C !important;
+    border-radius: 10px !important;
+    cursor: pointer;
+}
+
+.lista-banners::-webkit-scrollbar-thumb:hover,
+.lista-filmes::-webkit-scrollbar-thumb:hover {
+    background: #1685E5 !important;
+}
+
+.card-banner,
+.card-filme,
+.card-cartaz {
+    scroll-snap-align: start;
+    flex-shrink: 0 !important; /* Garante que os cards nunca espremam para caber na tela */
 }
 
 /* CARD DE ANÚNCIO */

@@ -1,5 +1,9 @@
 <svg width="1278" height="1874" viewBox="0 0 1278 1874" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<<<<<<< HEAD
 <rect x="-36.499" width="1313.97" height="1950.68" fill="url(#pattern0_275_9501)"/>
+=======
+<rect x="-36.4985" width="1313.97" height="1950.68" fill="url(#pattern0_275_9501)"/>
+>>>>>>> 52387b8 (feat: Atulizando HTML CSS NexFilm)
 <defs>
 <pattern id="pattern0_275_9501" patternContentUnits="objectBoundingBox" width="1" height="1">
 <use xlink:href="#image0_275_9501" transform="matrix(0.00157933 0 0 0.00106383 -0.00538476 0)"/>

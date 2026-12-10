@@ -8,7 +8,11 @@
 
 
 :root{
+<<<<<<< HEAD
     --color-dark:--color-dark: #000000;
+=======
+    --color-dark: #0000;
+>>>>>>> 52387b8 (feat: Atulizando HTML CSS NexFilm)
     --color-light: #ffff;
     --color-primary: #4E148C;
     --color-bluelight:#93CAF6;
